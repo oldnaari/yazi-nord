@@ -85,22 +85,22 @@ separator_style = { fg = "dark-gray" }
 [filetype]
 rules = [
     # Directories
-    { name = "*/", fg = "white", bold = true },
-    { name = "*.py", fg = "yellow" },
-    { name = "*.sh", fg = "yellow" },
+    { url = "*/", fg = "white", bold = true },
+    { url = "*.py", fg = "yellow" },
+    { url = "*.sh", fg = "yellow" },
 
     # Executables
-    { name = "*.exe",     fg = "cyan", bold = true },
+    { url = "*.exe",     fg = "cyan", bold = true },
     { mime = "application/x-executable",  fg = "cyan", bold = true },
     { mime = "application/x-sharedlib",   fg = "cyan" },
 
     # Archives
-    { name = "*.tar.gz",  fg = "magenta" },
-    { name = "*.dll",     fg = "magenta" },
-    { name = "*.dmg",     fg = "magenta" },
-    { name = "*.deb",     fg = "magenta" },
-    { name = "*.app",     fg = "magenta" },
-    { name = "*.app/",    fg = "magenta" },
+    { url = "*.tar.gz",  fg = "magenta" },
+    { url = "*.dll",     fg = "magenta" },
+    { url = "*.dmg",     fg = "magenta" },
+    { url = "*.deb",     fg = "magenta" },
+    { url = "*.app",     fg = "magenta" },
+    { url = "*.app/",    fg = "magenta" },
     { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio}", fg = "magenta" },
     { mime = "application/zip", fg="magenta" },
     { mime = "application/x-rar-compressed or application/vnd.rar", fg="magenta" },
@@ -109,19 +109,19 @@ rules = [
     { mime = "application/x-7z-compressed", fg="magenta" },
 
     # Data / table formats
-    { name = "*.db",      fg = "green" },
-    { name = "*.sqlite",  fg = "green" },
-    { name = "*.sqlite3", fg = "green" },
-    { name = "*.csv",     fg = "green" },
-    { name = "*.tsv",     fg = "green" },
-    { name = "*.parquet", fg = "green" },
-    { name = "*.feather", fg = "green" },
-    { name = "*.arrow",   fg = "green" },
+    { url = "*.db",      fg = "green" },
+    { url = "*.sqlite",  fg = "green" },
+    { url = "*.sqlite3", fg = "green" },
+    { url = "*.csv",     fg = "green" },
+    { url = "*.tsv",     fg = "green" },
+    { url = "*.parquet", fg = "green" },
+    { url = "*.feather", fg = "green" },
+    { url = "*.arrow",   fg = "green" },
     { mime = "application/json",   fg = "green" },
     { mime = "application/ndjson", fg = "green" },
     { mime = "application/x-sqlite3", fg = "green" },
-    { name = "*.yaml", fg = "green" },
-    { name = "*.yml",  fg = "green" },
+    { url = "*.yaml", fg = "green" },
+    { url = "*.yml",  fg = "green" },
 
     # Text / code
     { mime = "text/*", fg = "blue" },
@@ -135,7 +135,7 @@ rules = [
     { mime = "video/*", fg = "dark-gray" },
     # Documents
     # Fallback
-    { name = "*", fg = "white" },
+    { url = "*", fg = "white" },
 ]
 
 
